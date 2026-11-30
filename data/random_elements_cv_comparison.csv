@@ -1,0 +1,9 @@
+Z,symbol,name,block,w1_norm,w1_nm,multiscale_cosine,cie_delta_xy,true_srgb_hex,pred_srgb_hex
+4,Be,Beryllium,s,0.0753,28.61,0.5302,0.4506,#39FFC9,#35FF1C
+56,Ba,Barium,s,0.0618,23.5,0.2394,0.0865,#E7FF2E,#F6FF58
+17,Cl,Chlorine,p,0.0268,10.17,0.3502,0.0445,#91FF73,#8CFF6C
+36,Kr,Krypton,p,0.1369,52.01,0.2387,0.0873,#F4FF4D,#FF8B4E
+23,V,Vanadium,d,0.088,33.45,0.471,0.1964,#C6FF47,#4BFF67
+40,Zr,Zirconium,d,0.0637,24.2,0.4998,0.1412,#7AFF4A,#B8FF32
+65,Tb,Terbium,f,0.0221,8.4,0.8484,0.0351,#A1FF3F,#92FF4E
+96,Cm,Curium,f,0.1169,44.41,0.1632,0.1292,#FF7062,#FFC6BF

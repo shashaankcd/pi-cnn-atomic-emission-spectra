@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or trained PI-CNN checkpoint in your research, please cite the repository, dataset DOI, and preprint DOI below."
+title: "Physics-Informed Convolutional Neural Networks for Atomic Emission Spectra Prediction and Higher-Order Element Extrapolation"
+authors:
+  - name: "Shashaank CD"
+    affiliation: "School of Mechanical Engineering, Manipal Institute of Technology (MIT), Manipal Academy of Higher Education (MAHE), Manipal, Karnataka 576104, India"
+date-released: "2026-11-26"
+license: "MIT"
+repository-code: "https://github.com/PENDING_GITHUB_USERNAME/atomic-emission-spectra-pi-cnn"
+keywords:
+  - atomic-emission-spectroscopy
+  - physics-informed-neural-networks
+  - convolutional-neural-networks
+  - optimal-transport
+  - periodic-table
+  - spectral-prediction
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.PENDING_PREPRINT_DOI"
+    description: "Preprint manuscript DOI on Zenodo (replace PENDING_PREPRINT_DOI after upload)"
+  - type: doi
+    value: "10.5281/zenodo.PENDING_DATASET_DOI"
+    description: "Dataset and model checkpoint DOI on Zenodo (replace PENDING_DATASET_DOI after upload)"
