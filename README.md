@@ -89,5 +89,5 @@ python inference/predict_spectrum.py --Z 65 --output_dir ./examples
 
 - **GitHub Code Repository:** `https://github.com/shashaankcd/pi-cnn-atomic-emission-spectra`
 - **Zenodo Dataset & Checkpoints DOI:** `10.5281/zenodo.24683901` *(Archives condensed spectral tensors, extended descriptor tables, benchmark outputs, and model weights)*
-- **Zenodo Preprint DOI:** `10.5281/zenodo.PENDING_PREPRINT_DOI` *(Archives the camera-ready preprint PDF and complete LaTeX source bundle)*
+- **Zenodo Preprint DOI:** `10.5281/zenodo.24685914` *(Archives the camera-ready preprint PDF and complete LaTeX source bundle)*
 - **Integrity Verification:** Verify all files using `sha256sum -c SHA256SUMS.txt`.
